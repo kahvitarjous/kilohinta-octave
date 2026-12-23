@@ -1,0 +1,10 @@
+Name: kilohinta
+Version: 1.0.0
+Date: 2026-12-23
+Author: Kahvi Tarjous
+Maintainer: Kahvi Tarjous
+Title: Price Per Kilo (Kilohinta) Calculator
+Description: Compute price per kilo (EUR/kg) from a pack price and weight in grams, vectorised, and rank grocery or coffee offers cheapest per kilo first. A 450 g bag at 5.49 EUR is 12.20 EUR/kg; a 500 g bag at 6.00 EUR is 12.00 EUR/kg.
+License: MIT
+Categories: Shopping, Finland, Coffee
+Depends: octave (>= 6.0.0)
